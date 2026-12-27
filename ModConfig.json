@@ -1,0 +1,38 @@
+{
+  "ModId": "p3ppc.costumeFramework",
+  "ModName": "P3P Costume Framework",
+  "ModAuthor": "Noradex",
+  "ModVersion": "1.0.0",
+  "ModDescription": "A wardrobe for P3P: base-game outfits plus costumes from other mods, picked from the Equip menu.",
+  "ModDll": "p3ppc.costumeFramework.dll",
+  "ModIcon": "Preview.png",
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "IsUniversalMod": false,
+  "ModDependencies": [
+    "p5rpc.modloader",
+    "crifs.v2.hook",
+    "reloaded.universal.fileemulationframework.pak",
+    "reloaded.sharedlib.hooks",
+    "Reloaded.Memory.SigScan.ReloadedII"
+  ],
+  "OptionalDependencies": [
+    "P3PPC.MultipleWeapons",
+    "p3ppc.multipleweapons.costumes",
+    "p3ppc.fesfusionspells",
+    "p3ppc.fesfusionspellanimations"
+  ],
+  "SupportedAppId": ["p3p.exe"],
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 764411
+    }
+  },
+  "ProjectUrl": "https://gamebanana.com/mods/764411"
+}
+
+
+
+
