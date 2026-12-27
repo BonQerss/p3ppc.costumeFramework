@@ -17,7 +17,7 @@
     <Reference Include="PAK.Stream.Emulator.Interfaces" HintPath="$(ReloadedMods)/reloaded.universal.fileemulationframework.pak/PAK.Stream.Emulator.Interfaces.dll" Private="false" />
     <None Update="ModConfig.json" CopyToOutputDirectory="PreserveNewest" />
     <None Update="Preview.png" CopyToOutputDirectory="PreserveNewest" />
-    <None Update="README.md" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\README.md" Link="README.md" CopyToOutputDirectory="PreserveNewest" />
     <None Update="Sprites\outfit.spr" CopyToOutputDirectory="PreserveNewest" />
   </ItemGroup>
 </Project>
